@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Nunito', 'Segoe UI', sans-serif;
+    @apply bg-purple-50 text-gray-800 dark:bg-gray-950 dark:text-gray-100;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-purple-100 dark:bg-gray-800;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-purple-400 dark:bg-purple-600 rounded-full;
+  }
+}
+
+@layer components {
+
+  /* ── Gradient Buttons ── */
+  .btn-gradient {
+    @apply inline-flex items-center gap-2 px-6 py-3 rounded-2xl font-bold text-white bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600 active:scale-95 transition-all duration-200 shadow-md hover:shadow-lg;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center gap-2 px-6 py-3 rounded-2xl font-bold border-2 border-purple-400 text-purple-600 dark:text-purple-300 dark:border-purple-500 hover:bg-purple-50 dark:hover:bg-purple-900/30 active:scale-95 transition-all duration-200;
+  }
+
+  .btn-green {
+    @apply inline-flex items-center gap-2 px-6 py-3 rounded-2xl font-bold text-white bg-gradient-to-r from-emerald-400 to-cyan-400 hover:from-emerald-500 hover:to-cyan-500 active:scale-95 transition-all duration-200 shadow-md;
+  }
+
+  .btn-sm {
+    @apply px-4 py-2 text-sm rounded-xl;
+  }
+
+  /* ── Cards ── */
+  .card {
+    @apply bg-white dark:bg-gray-800 rounded-3xl shadow-card border border-purple-100 dark:border-gray-700 p-6 transition-all duration-200;
+  }
+
+  .card-hover {
+    @apply hover:shadow-card-lg hover:-translate-y-1;
+  }
+
+  /* ── Form Controls ── */
+  .input-field {
+    @apply w-full px-4 py-3 rounded-2xl border-2 border-purple-100 dark:border-gray-600 bg-purple-50/50 dark:bg-gray-700/50 text-gray-800 dark:text-gray-100 placeholder-gray-400 dark:placeholder-gray-500 focus:outline-none focus:border-purple-400 dark:focus:border-purple-500 focus:ring-2 focus:ring-purple-100 dark:focus:ring-purple-900/30 transition-all duration-200 font-nunito text-base;
+  }
+
+  .select-field {
+    @apply input-field cursor-pointer;
+  }
+
+  /* ── Labels ── */
+  .form-label {
+    @apply block text-sm font-bold text-gray-700 dark:text-gray-300 mb-1.5;
+  }
+
+  /* ── Badge ── */
+  .badge {
+    @apply inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-bold;
+  }
+
+  .badge-purple {
+    @apply badge bg-purple-100 text-purple-700 dark:bg-purple-900/40 dark:text-purple-300;
+  }
+
+  .badge-pink {
+    @apply badge bg-pink-100 text-pink-700 dark:bg-pink-900/40 dark:text-pink-300;
+  }
+
+  .badge-green {
+    @apply badge bg-emerald-100 text-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-300;
+  }
+
+  /* ── Section title ── */
+  .section-title {
+    @apply text-2xl font-extrabold text-gray-800 dark:text-gray-100;
+  }
+
+  .section-sub {
+    @apply text-gray-500 dark:text-gray-400 text-sm mt-1;
+  }
+}

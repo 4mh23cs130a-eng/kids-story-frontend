@@ -1,0 +1,72 @@
+.dashboard {
+    background: linear-gradient(145deg, #f9f0ff 0%, #fff5f8 50%, #f0f9ff 100%);
+    padding-bottom: 60px;
+}
+
+.dash-header {
+    text-align: center;
+    padding: 40px 0 28px;
+}
+
+.dash-header h1 {
+    font-size: 2rem;
+    font-weight: 900;
+    margin-bottom: 8px;
+}
+
+.dash-header p {
+    color: var(--text-light);
+}
+
+.prompt-card {
+    margin-bottom: 24px;
+}
+
+.prompt-card textarea {
+    min-height: 110px;
+    font-size: 1rem;
+}
+
+.result-card {
+    margin-top: 24px;
+}
+
+.result-title {
+    font-size: 1.3rem;
+    font-weight: 900;
+    margin-bottom: 16px;
+    border-bottom: 2px dashed var(--border);
+    padding-bottom: 12px;
+}
+
+.story-text {
+    white-space: pre-wrap;
+    line-height: 1.85;
+    font-size: 0.97rem;
+    background: var(--bg);
+    padding: 18px;
+    border-radius: var(--radius-sm);
+    border-left: 4px solid var(--lavender-dark);
+    color: var(--text);
+}
+
+.result-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.comic-img {
+    width: 100%;
+    border-radius: var(--radius-sm);
+    border: 2px solid var(--border);
+    display: block;
+}
+
+.story-video {
+    width: 100%;
+    border-radius: var(--radius-sm);
+    background: #000;
+    display: block;
+}

@@ -1,0 +1,46 @@
+.my-stories {
+    background: linear-gradient(145deg, #f9f0ff 0%, #fff5f8 50%, #f0f9ff 100%);
+    padding-bottom: 60px;
+}
+
+.ms-header {
+    text-align: center;
+    padding: 40px 0 32px;
+}
+
+.ms-header h1 {
+    font-size: 2rem;
+    font-weight: 900;
+    margin-bottom: 8px;
+}
+
+.ms-header p {
+    color: var(--text-light);
+}
+
+.ms-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.ms-empty {
+    text-align: center;
+    padding: 60px 24px;
+}
+
+.ms-empty-icon {
+    font-size: 4rem;
+    display: block;
+    margin-bottom: 16px;
+}
+
+.ms-empty h3 {
+    font-size: 1.3rem;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.ms-empty p {
+    color: var(--text-light);
+}
